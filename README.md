@@ -66,49 +66,4 @@ notepad/
 
 ## License
 
-MIT — see [LICENSE](LICENSE).- Python 3.10+
-- Tkinter (bundled with standard Python installs on Windows/macOS; on Linux install via `sudo apt install python3-tk`)
-
-No external dependencies — pure standard library.
-
-## Usage
-
-```bash
-git clone https://github.com/AryanAnand-25raj/notepad.git
-cd notepad
-python notepad.py
-```
-
-## Keyboard Shortcuts
-
-| Action        | Shortcut         |
-|---------------|-------------------|
-| New           | `Ctrl+N`          |
-| Open          | `Ctrl+O`          |
-| Save          | `Ctrl+S`          |
-| Save As       | `Ctrl+Shift+S`     |
-| Find & Replace| `Ctrl+F`          |
-| Select All    | `Ctrl+A`          |
-| Increase Font | `Ctrl+=`          |
-| Decrease Font | `Ctrl+-`          |
-
-## Project Structure
-
-```
-notepad/
-├── notepad.py      # Application source
-├── README.md
-├── LICENSE
-└── .gitignore
-```
-
-## Roadmap
-
-- [ ] Dark mode
-- [ ] Multiple tabs
-- [ ] Syntax highlighting for common file types
-- [ ] Recent files list
-
-## License
-
 MIT — see [LICENSE](LICENSE).
