@@ -16,7 +16,7 @@ A lightweight text editor built with Python's Tkinter — a clean rebuild of the
 ## Screenshot
 
 _Add a screenshot here — take one of the app running and drop it in a `screenshots/` folder, then reference it:_
-`![Notepad screenshot](screenshots/notepad.png)`
+`C:\Users\ASUS\Downloadsnotepad.png'
 
 ## Requirements
 
